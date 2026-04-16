@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "fggtNIw002A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lucas\\Documents\\UNA\\1-semestre\\Daniel - interacao humana e computador ux\\OlaMundoBlazor\\OlaMundoBlazor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lucas\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.5\\microsoft.aspnetcore.app.internal.assets.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
